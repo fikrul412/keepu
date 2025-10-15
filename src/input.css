@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-purple-dark: #9929EA;
+  --color-purple-light: #CC66DA;
+  --color-yellow-mac: #FAEB92;
+  --color-secondary-2:#A7C1A8;
+  --color-secondary-1:#819A91;
+  --color-accent-1:#D1D8BE;
+  --color-primary-1:#EEEFE0;
+}
